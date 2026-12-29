@@ -13,6 +13,6 @@ permissions:
 jobs:
   dependabot:
     if: ${{ github.actor == 'dependabot[bot]' || github.actor == 'dependabot-preview[bot]' }}
-    uses: sortie-ai/shared-workflows/.github/workflows/dependabot-merge.yml@d7d3eee35a3a49856abbb780d503eee59b5d5c6a # v1.0.0
+    uses: sortie-ai/shared-workflows/.github/workflows/dependabot-merge.yml@5bacbcfc473e44b27fd0a308337688701b17eb69 # v1.2.1
     secrets:
       bot-token: ${{ secrets.CICDBOT_TOKEN }}
