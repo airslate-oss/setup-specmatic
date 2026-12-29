@@ -10,6 +10,10 @@ This file starts at 1.8.0. Earlier releases are described on the
 
 ## [Unreleased]
 
+### Security
+
+- Updated the bundled `undici` to 6.29.2 and `semver` to 7.8.6, which fixes denial of service, response splitting, and TLS certificate validation bypass in `undici` and a slow regular expression in `semver`. ([#850](https://github.com/airslate-oss/setup-specmatic/pull/850))
+
 ## [1.8.1] - 2026-08-18
 
 ### Fixed
